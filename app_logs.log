@@ -1,0 +1,10 @@
+2026-05-17 22:47:14,642 - INFO - Caso 1: Cliente creado con éxito.
+2026-05-17 22:47:14,642 - WARNING - Caso 2 esperado: El correo 'pedro_sin_correo' no tiene un formato válido.
+2026-05-17 22:47:14,643 - INFO - Caso 3: Reserva 501 exitosa.
+2026-05-17 22:47:14,643 - WARNING - Caso 4 esperado: No se pudo calcular el costo de la reserva. | Causa: Las horas de asesoría deben ser mayores a cero.
+2026-05-17 22:47:14,643 - WARNING - Caso 5 esperado: No se puede confirmar una reserva que ya fue cancelada.
+2026-05-17 22:47:14,643 - INFO - Caso 6: Reserva 504 exitosa con descuento.
+2026-05-17 22:47:14,643 - WARNING - Caso 7 esperado: El correo 'correo_roto_despues' no tiene un formato válido.
+2026-05-17 22:47:14,643 - INFO - Caso 8: Reserva 505 de asesoría exitosa.
+2026-05-17 22:47:14,644 - INFO - Caso 9: Cancelación de reserva exitosa.
+2026-05-17 22:47:14,644 - WARNING - Caso 10 esperado: No se pudo calcular el costo de la reserva.
